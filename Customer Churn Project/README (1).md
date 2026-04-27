@@ -101,4 +101,4 @@ High-risk customers were exported to CSV for business action.
 
 ## 👩‍💻 Author
 
-Thinuri
+Thinuri Uthsarani
